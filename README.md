@@ -15,7 +15,7 @@
   <a href="https://github.com/zentinelproxy/zentinel-agent-go-sdk/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/zentinelproxy/zentinel-agent-go-sdk/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-9b4d8a?style=flat&labelColor=1f161e">
   <img alt="Agent protocol: v2" src="https://img.shields.io/badge/agent%20protocol-v2-f68d31?style=flat&labelColor=1f161e">
-  <img alt="Go 1.24+" src="https://img.shields.io/badge/go-1.24%2B-f68d31?style=flat&labelColor=1f161e&logo=go&logoColor=white">
+  <img alt="Go 1.26+" src="https://img.shields.io/badge/go-1.26%2B-f68d31?style=flat&labelColor=1f161e&logo=go&logoColor=white">
 </p>
 
 <p align="center">
@@ -121,7 +121,7 @@ go get github.com/zentinelproxy/zentinel-agent-go-sdk@v0.3.0
 `v0.3.0` (tagged 2026-10-22) is the first tag with the current module path; a
 plain `go get` resolves to it. Do not use `v0.2.0`: its `go.mod` still declares
 the old module path (`github.com/raskell-io/sentinel-agent-go-sdk`) and fails,
-and it predates the protocol v2 fixes. The module needs Go 1.24 or later
+and it predates the protocol v2 fixes. The module needs Go 1.26 or later
 (`go.mod`).
 
 ## API overview
