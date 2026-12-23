@@ -4,7 +4,7 @@ This guide will help you create your first Zentinel agent in under 5 minutes.
 
 ## Prerequisites
 
-- Go 1.22+
+- Go 1.26+
 - Zentinel proxy (for testing with real traffic)
 
 ## Step 1: Create a New Project

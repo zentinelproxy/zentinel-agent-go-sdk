@@ -4,7 +4,7 @@ This guide will walk you through creating your first Zentinel agent in Go.
 
 ## Prerequisites
 
-- Go 1.21 or later
+- Go 1.26 or later
 - A running Zentinel proxy instance (or just the SDK for development)
 
 ## Installation
